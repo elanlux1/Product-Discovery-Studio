@@ -1,0 +1,10 @@
+Fictional training interview; all figures and names are synthetic.
+Sarah, Head of Operations: Over the last 30 days we handled 120 onboarding cases. 96 were completed and 24 remain in progress.
+Sarah: 88 cases required manual cross-system verification. Our work spans Salesforce, Jira, Slack, email and the customer platform.
+Sarah: We found 232 verification activities, 210 with durations. Their total recorded duration was 4,620 minutes. The blended staff cost is €42 per hour. The remaining 22 activities have no recorded duration, affecting 15 customers.
+Sarah: Of the 88 manual verification cases, 40 were low severity, 33 medium and 15 high.
+Sarah: Our target onboarding time is seven days. The completed cases averaged 12.5 days. The largest observed deviation from the stage target was handover, 2.4 days above target.
+Sarah: Delays led to €1,500 in service credits. €36,000 in invoice amounts are pending or deferred; that is not proven lost revenue.
+Sarah: Our immediate goal is to decrease manual verification effort and improve onboarding visibility. We need clear ownership of exceptions and an auditable record of updates.
+Sarah: We also want to reduce onboarding cycle time toward seven days. We have not agreed a verification-time target yet.
+Sarah: We have not established the root cause of missing time logs. We need 90 days of source data before estimating recurring annual savings. No production system access or live integrations have been approved.
